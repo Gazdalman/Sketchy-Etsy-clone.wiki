@@ -1,5 +1,3 @@
-# User Stories
-
 ## User Story from Shopper Perspective
 
 - I want to find handmade products, so I can display the craftsmanship in my home and support small businesses.
