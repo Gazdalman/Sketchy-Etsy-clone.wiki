@@ -1,9 +1,9 @@
-[Features List](/Features-List)
+[Features List](https://github.com/Gazdalman/Sketchy-Etsy-clone/wiki/Features-List)
 
-[User Stories]()
+[User Stories](https://github.com/Gazdalman/Sketchy-Etsy-clone/wiki/User-Stories)
 
-[Database Schema]()
+[Database Schema](https://github.com/Gazdalman/Sketchy-Etsy-clone/wiki/Database-Schema)
 
-[Backend Documentation]()
+[Backend Documentation](https://github.com/Gazdalman/Sketchy-Etsy-clone/wiki/Backend-Documentation)
 
-[Frontend Documentation]()
+[Frontend Documentation](https://github.com/Gazdalman/Sketchy-Etsy-clone/wiki/Frontend-Documentation)
