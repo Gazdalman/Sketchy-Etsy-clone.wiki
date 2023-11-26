@@ -1,5 +1,3 @@
-# MVP List
-
 Sketchy, an Etsy clone, is a website where users can post the products they want to sell and purchase other users' products. No matter how useless, moderately disturbing, or illegal (not really though) they may appear to be.
 
 ## 1. New account creation, log in, log out, and guest/demo login --Nina
