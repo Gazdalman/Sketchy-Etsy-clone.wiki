@@ -1,130 +1,195 @@
-# Work in Progress - to be completed...
+Backend Routes
 
-## Auth Routes
+# SKETCHY ETSY
 
-### Universal - hits every route
+# User Authentification
 
-Authentication check.
+Route that verifies users existence
 
-### Login
+### `GET /api/auth/`
 
-This route logs the user in and sets them as the current user.
+# Login
 
-### Logout
+Route to log in a user
 
-Deletes the user's current session, logging them out and reverting the current user to null.
+### `POST /api/auth/login`
 
-### Signup
+# Sign Up
 
-Creates a new user instance using the form data passed to it from the front end and logs them in.
-This route also creates a new wishlist instance and cart instance linking, and linking them with the newly created user instance.
+Route to sign up a user
 
-### Error Handling
+### `POST /api/auth/signup`
 
-Triggers for any unauthorized attempted access to routes that are authorization protected.
+# Log out
 
+Route to log out a user
 
-## User Routes
+### `GET /api/auth/logout`
 
-### Get All Users
+# Home Page
 
-* Login Required
-Gathers all users in the database
+Route to get to Sketchy Etsy Home Page
 
-### Get Current User
+### `GET /api/auth/`
 
-* Login Required
-Gathers the currently signed-in user's stored information.
+# Products
 
-### Delete Current User
+Route to see all the Products
 
-* Login Required
-Fully deletes the user's account from the database.
+### `GET /api/products/`
 
+# Product Details
 
-### Edit User
+Route to see specific Products
 
-* Login Required
-Edit the current user's account details
-- Currently only allows for bare minimum edits to the user's account
-- Coming soon => Ability to change password
+### `GET /api/products/<int:id>`
 
+# Product List by User
 
-## Product Routes
+Route to see all of a specific users products
 
-### Get All Products
+### `GET /api/products/user/<int:id>`
 
-Gathers all products in the database
-Method: GET
-function name = get_all
+# Product Creation
 
-### Get Current User's Products
+Route to create a product post
 
-Gathers only the products with the seller_id matching the currently signed-in user's ID.
-Method: GET
-function name = user_products
+### `POST /api/products/form`
 
-### Get A Product
+# Delete a Product
 
-Gets a specific product based on the product ID.
-Method: GET
-function name = specific_product
+Route to delete a product post
 
-### Create Product
+### `DELETE /api/products/<int:id>`
 
-* Login Required
-Creates a new product instance with form data passed to it from the front end.
-Method: POST
-function name = create_prod
+# Edit a Product Post
 
-### Delete Product
+Route to edit an existing Product post
 
-* Login Required
-Deletes a product instance by its id.
-Method: DELETE
-function name = delete_product
+### `PUT /api/products/<int:id>/edit`
 
-### Edit Product
+# Delete a Product Image
 
-* Login Required
-Applies changes to product details based on form data passed to it from the front end.
-Method: PUT
-function name = edit_product
+Route to delete a specific image on a post
 
-### Remove Product Images
+### `DELETE /api/products/images/<int:id>`
 
-* Login Required
-Removes specified images from a product instance by the product's id.
-Method: DELETE
-function name = removes_images
+# Add a Product Image
 
-### Add Product Images
+Route to add a product image to a product post
 
-* Login Required
-Adds images to a product instance by the product's id.
-Method: POST
-function name = add_images
+### `POST /api/products/<int:id>/images`
 
+# Review list for a Product
 
-## Wishlist Routes
+Route to view all reviews for a product
 
-### Get All Wishlist Items
+### `GET /api/reviews/<int:productId>`
 
-* Login Required
-Gets all products in the current user's wishlist.
-Method: GET
-function name = all_wishlist
+# Review list for a User
 
-### Add Product to Wishlist
+Route to view all reviews by a user
 
-* Login Required
-Adds product specified by its id to the current user's wishlist.
-Method: POST
-function name = new_wishlist
+### `GET /api/reviews/<int:id>/reviews`
 
-### Remove Item from Wishlist
+# Create a Review
 
-* Login Required
-Removes product by its id from the current user's wishlist.
-Method: DELETE
-function name = delete_wishlist
+Route to create a review for a post
+
+### `POST /api/reviews/<int:productId>/new`
+
+# Edit a Review
+
+Route to edit a review current user made
+
+### `PUT /api/reviews/<int:id>/edit`
+
+# Delete a Review
+
+Route to delete a review made by the current user
+
+### `DELETE /api/reviews/<int:id>/delete`
+
+# All user orders
+
+Route to get all user orders
+
+### `GET /api/orders/`
+
+# Get Specific Order Details
+
+Route to get a specific order placed by the user
+
+### `GET /api/orders/<int:id>`
+
+# Place a New Order
+
+Route to place a new order
+
+### `POST /api/orders/place`
+
+# Shopping Cart
+
+Route to get the current users shopping cart
+
+### `GET /api/cart/`
+
+# Add to Shopping Cart
+
+Route to add an item to the cart
+
+### `POST /apo/cart/<int:id>`
+
+# Delete an item from Shopping Cart
+
+Route to delete an item from the shopping cart
+
+### `/api/cart/product/<int:id>`
+
+# Change the quantity in Shopping Cart
+
+Route to update an items quantity in the shopping cart
+
+### `PUT /api/cart/<string:change>/<int:itemId>`
+
+# List of Users
+
+Route to query for all users and return them in a dictionary
+
+### `GET /api/users/`
+
+# Get specific User
+
+Route to query for a specific user by id
+
+### `GET /api/users/<int:id>`
+
+# Delete a User
+
+Route to delete a user
+
+### `DELETE /api/users/`
+
+# Create a User
+
+Route to create a user
+
+### `POST /api/users/<int:id>`
+
+# Wish List
+
+Route to retrieve wishlist of current user
+
+### `GET /api/wishlist/`
+
+# Add product to the current users Wish list
+
+Route to add an item to the current users wish list
+
+### `POST /api/wishlist/add-wish/<int:id>`
+
+# Delete from wishlist
+
+Route to delete an item from the current users wish list
+
+### `DELETE /api/delete-wish/<int:id>`
