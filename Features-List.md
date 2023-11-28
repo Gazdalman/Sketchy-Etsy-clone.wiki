@@ -5,7 +5,7 @@ Sketchy, an Etsy clone, is a website where users can post the products they want
   *  Users can sign up, log in, and log out.
   *  Users can use a demo log in to try the site.
   *  Users can't use certain features without logging in (like creating products, buying products, and reviewing products).
-  *  Logged in users are directed to their profile page which displays their products.
+  *  Logged in users are directed to their profile page which displays their products. <- Currently redirects to product page
   *  Logged out users are directed to a page displaying several recent products.
 
 ## 2. Products --Toney
