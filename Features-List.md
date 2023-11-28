@@ -18,7 +18,7 @@ Sketchy, an Etsy clone, is a website where users can post the products they want
   *  Product owner can comment on reviews on their products, but only once
   *  Logged in users can edit their own reviews as long as owner hasn't commented on it.
   *  Both reviews and comments can be deleted by the user that made them.
-  *  All users can see reviews and comments left on products.
+  *  All users can see reviews and comments left on products. <- Comments comming soon
 
 ## 4. Shopping Cart --Nina
   *  Logged in users can see their shopping carts.
@@ -29,7 +29,7 @@ Sketchy, an Etsy clone, is a website where users can post the products they want
   *  Logged in users can view products they have marked as "favorite".
   *  Logged in users can add or remove products to favorites.
 
-## 6. Search --Rod
+## 6. Search --Rod (Feature coming soon)
   *  All users can search for products or categories in the catalogue.
 
 ## 7. Past Orders/Reorder --Ann
